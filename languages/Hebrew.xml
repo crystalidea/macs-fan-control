@@ -12,8 +12,8 @@
         <popupMenuItemReset>אפס להגדרה אוטומטית</popupMenuItemReset>
         <fanControlAutomatic>אוטומטי</fanControlAutomatic>
         <fanControlAutomaticInfo>אוטומטי ‫(‬נשלט ע‫"‬י המערכת‫)‬</fanControlAutomaticInfo>
-        <fanControlConstant>קבע ערך של 1‫%‬</fanControlConstant>
-        <fanControlSensor>מבוסס על 1‫%‬</fanControlSensor>
+        <fanControlConstant>קבע ערך של %1</fanControlConstant>
+        <fanControlSensor>מבוסס על %1</fanControlSensor>
         <fanControlUnknown>לא ידוע‫!‬</fanControlUnknown>
         <buttonFanControlCustom>מותאם אישית‫...‬</buttonFanControlCustom>
         <buttonFanControlCustomInfo>ציין מצב שליטה מותאם אישית</buttonFanControlCustomInfo>

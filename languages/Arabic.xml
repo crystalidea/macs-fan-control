@@ -24,7 +24,7 @@
         <messageHelperToolInstall>التطبيق يحتاج تثبيت اداة مساعدة للتحكم في المروحة. يمكنك تخطي هذا إذا كنت ترغب في مراقبة المراوح &amp; حساسات درجة الحرارة.</messageHelperToolInstall>
         <messageHelperToolUpgrade>يحتاج البرنامج إلى تثبيت إصدار محدث من أداة المساعدة المستخدمة للتحكم في المروحة.</messageHelperToolUpgrade>
         <messageFanControlNotAvailableTitle>التطبيق غير متاح</messageFanControlNotAvailableTitle>
-        <messageFanControlNotAvailable>البرنامج غير قادر على الاتصال بالتطبيق المساعد لتمكينه بالشكل الصحيح للتحكم بالسرعات. \n\تأكد من ادخال كلمة سر المدير عند الطلب.\n\nلا يزال بإمكانك استخدام التطبيق في وضع المراقبة فقط.</messageFanControlNotAvailable>
+        <messageFanControlNotAvailable>البرنامج غير قادر على الاتصال بالتطبيق المساعد لتمكينه بالشكل الصحيح للتحكم بالسرعات. \n\nتأكد من ادخال كلمة سر المدير عند الطلب.\n\nلا يزال بإمكانك استخدام التطبيق في وضع المراقبة فقط.</messageFanControlNotAvailable>
         <messageFanControlNotAvailableButtonMonitoringOnly>وضع المراقبة فقط</messageFanControlNotAvailableButtonMonitoringOnly>
         <messageNoFansDetected>لا مراوح مكتشفة, رجاءاً قم بعمل [reset SMC](https://support.apple.com/ar-ae/HT201295)</messageNoFansDetected>
         <messageNoFansAvailable>لا يحتوي هذا الكمبيوتر على أي مراوح ويتم تبريده بشكل طبيعي</messageNoFansAvailable>
@@ -58,7 +58,7 @@
         <presetCreateNew>جديد</presetCreateNew>
         <presetCreateNewTitle>قم بإنشاء إعداد مسبق جديد</presetCreateNewTitle>
         <presetCreateNewMessage>يتحكم النظام حاليًا في جميع المراوح. \n\nالرجاء تغيير التحكم إلى مخصص على الأقل لواحدة من المراوح ليتمكن من إنشاء إعداد مسبق جديد.</presetCreateNewMessage>
-        <presetCreateNewMessage2>الرجاء تغيير التحكم لواحد على الأقل من المراوح لديك ، لأنهم جميعًا يقومون حاليًا بتدوير كامل يطابق الإعداد المسبق الموجود '٪ 1'.</presetCreateNewMessage2>
+        <presetCreateNewMessage2>الرجاء تغيير التحكم لواحد على الأقل من المراوح لديك ، لأنهم جميعًا يقومون حاليًا بتدوير كامل يطابق الإعداد المسبق الموجود '%1'.</presetCreateNewMessage2>
         <presetCreateNewButton>اعداد مخصص ل '%1' مروحة</presetCreateNewButton>
     </Presets>
     <UpgradeToProDialog>
@@ -145,7 +145,7 @@
     </RateMeDialog>
     <UninstallDialog>
         <title>هل تريد إلغاء تثبيت Fan Control على أجهزة Mac؟</title>
-        <message>أنت على وشك إلغاء تثبيت التطبيق بالكامل من جهاز Mac الخاص بك بما في ذلك تفضيلاته وأداة مساعد المعجبين وبيانات الترخيص لإصدار Pro. سيتم إرجاع جميع التعديلات التي تم إجراؤها على التحكم الافتراضي في المروحة وسيتم التحكم في المروحة (المراوح) تلقائيًا بواسطة النظام. \ n \ n قد يُطلب منك تخويل التطبيق ليتمكن من إزالة تثبيت نفسه.</message>
+        <message>أنت على وشك إلغاء تثبيت التطبيق بالكامل من جهاز Mac الخاص بك بما في ذلك تفضيلاته وأداة مساعد المعجبين وبيانات الترخيص لإصدار Pro. سيتم إرجاع جميع التعديلات التي تم إجراؤها على التحكم الافتراضي في المروحة وسيتم التحكم في المروحة (المراوح) تلقائيًا بواسطة النظام.\n\nقد يُطلب منك تخويل التطبيق ليتمكن من إزالة تثبيت نفسه.</message>
         <authorizeText>يرجى السماح للتطبيق ليتمكن من إلغاء تثبيت أداة مساعد المعجبين.</authorizeText>
         <buttonUninstall>الغاء تثبيت</buttonUninstall>
     </UninstallDialog>

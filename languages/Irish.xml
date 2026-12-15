@@ -71,7 +71,7 @@
     </UpgradeToProDialog>
     <TrialDialog>
         <trialVersion>Leagan trialach</trialVersion>
-        <message>Go raibh maith agat as triail a bhaint as $1</message>
+        <message>Go raibh maith agat as triail a bhaint as %1</message>
         <messageSecondary>The only app able to control fans on Intel-based Macs in Windows</messageSecondary>
         <timeLeftDays>Tá %1 lá fágtha agat de do thréimhse trialach.</timeLeftDays>
         <timeLeftHours>Tá %1 uair fágtha agat de do thréimhse trialach.</timeLeftHours>
